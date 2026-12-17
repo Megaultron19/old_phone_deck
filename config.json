@@ -1,0 +1,29 @@
+{
+  "port": 8765,
+  "accent": "#3b82f6",
+  "media_app": "spotify.exe",
+  "colors": {
+    "pink": "#ec4899",
+    "blue": "#3b82f6",
+    "orange": "#f59e0b",
+    "purple": "#8b5cf6",
+    "sky": "#0ea5e9",
+    "red": "#ef4444",
+    "green": "#22c55e"
+  },
+  "apps": [
+    {"label": "Claude", "icon": "chat", "color": "pink",
+     "open": ["%LOCALAPPDATA%\\AnthropicClaude\\claude.exe", "https://claude.ai"]},
+    {"label": "WhatsApp", "icon": "phone", "color": "pink", "open": "whatsapp:"},
+    {"label": "Discord", "icon": "headset", "color": "pink", "open": "discord:"},
+    {"label": "Spotify", "icon": "music", "color": "pink", "open": "spotify:"},
+    {"label": "Chrome", "icon": "globe", "color": "blue", "run": "start chrome"},
+    {"label": "VS Code", "icon": "code", "color": "blue", "run": "code"},
+    {"label": "Terminal", "icon": "term", "color": "blue", "run": "start wt"},
+    {"label": "Explorer", "icon": "folder", "color": "blue", "run": "explorer"},
+    {"label": "Calendar", "icon": "cal", "color": "blue", "open": "outlookcal:"},
+    {"label": "Task Mgr", "icon": "pulse", "color": "orange", "run": "taskmgr"},
+    {"label": "Settings", "icon": "sliders", "color": "orange", "open": "ms-settings:"},
+    {"label": "Snip", "icon": "scissors", "color": "orange", "open": "ms-screenclip:"}
+  ]
+}
